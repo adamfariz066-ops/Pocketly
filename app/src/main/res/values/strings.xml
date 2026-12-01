@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Poketly</string>
+    <string name="title_calculate">Calculate Today\'s Budget</string>
+    <string name="hint_balance">Current balance</string>
+    <string name="hint_fixed">Fixed costs until next income</string>
+    <string name="hint_spent">Today\'s spending</string>
+    <string name="btn_pick_date">Select next income date</string>
+    <string name="label_saving">Saving mode (spend 90%, set aside 10%)</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_share">Share summary</string>
+    <string name="title_results">Results</string>
+    <string name="nav_calculate">Calculate</string>
+    <string name="nav_last">Last Record</string>
+    <string name="nav_about">About</string>
+    <string name="title_last">Last Record</string>
+    <string name="no_record">No saved record yet. Do a calculation first.</string>
+    <string name="share_chooser">Share budget summary</string>
+    <string name="title_about">About</string>
+    <string name="about_desc">Helps students find a safe daily spending limit after fixed costs are deducted.</string>
+    <string name="about_name">Adam Fariz bin Muhamad Amin</string>
+    <string name="about_student_no">Student number: 2025239224</string>
+    <string name="about_group">Group: CS2703B2</string>
+    <string name="about_programme">Programme code: CS270</string>
+    <string name="about_github">https://github.com/adamfariz066-ops/Pocketly</string>
+    <string name="about_copyright">© 2026 Adam Fariz bin Muhamad Amin. ICT602 Individual Assignment. All rights reserved.</string>
+    <string name="disclaimer">This app is a simple budgeting guide only. It gives no investment advice and does not process real payments.</string>
+</resources>
