@@ -25,4 +25,5 @@
     <string name="about_github">https://github.com/adamfariz066-ops/Pocketly</string>
     <string name="about_copyright">© 2026 Adam Fariz bin Muhamad Amin. ICT602 Individual Assignment. All rights reserved.</string>
     <string name="disclaimer">This app is a simple budgeting guide only. It gives no investment advice and does not process real payments.</string>
+
 </resources>

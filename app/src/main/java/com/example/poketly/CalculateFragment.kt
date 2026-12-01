@@ -1,4 +1,6 @@
 package com.example.poketly
+
+
 import android.os.Bundle
 import android.view.View
 import android.widget.TextView
@@ -132,6 +134,16 @@ class CalculateFragment : Fragment(R.layout.fragment_calculate) {
                 tvNotice.visibility = if (notes.isEmpty()) View.GONE else View.VISIBLE
 
                 card.visibility = View.VISIBLE
+
+                // 5) simpan rekod terakhir yang valid (SharedPreferences)
+                RecordStore.save(
+                    requireContext(),
+                    SavedRecord(
+                        balance, fixed, selectedDate!!.toEpochDay(), spent,
+                        switchSaving.isChecked, days, r.dailyBudget, r.remainingToday,
+                        r.status.label, r.emergencyFund, r.newBudget, System.currentTimeMillis()
+                    )
+                )
             } catch (e: Exception) {
                 Toast.makeText(requireContext(), "Something went wrong. Please check your inputs.", Toast.LENGTH_LONG).show()
             }
@@ -146,6 +158,11 @@ class CalculateFragment : Fragment(R.layout.fragment_calculate) {
             selectedDate = null
             btnDate.setText(R.string.btn_pick_date)
             card.visibility = View.GONE
+        }
+
+        // ---- butang Share ----
+        view.findViewById<MaterialButton>(R.id.btnShare).setOnClickListener {
+            ShareUtil.shareRecord(requireContext(), RecordStore.load(requireContext()))
         }
     }
 }
