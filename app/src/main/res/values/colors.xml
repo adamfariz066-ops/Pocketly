@@ -5,4 +5,9 @@
     <color name="status_safe">#1B7F3B</color>
     <color name="status_careful">#9A5B00</color>
     <color name="status_exceeded">#B3261E</color>
+    <color name="primary">#1B6B4A</color>
+    <color name="primary_dark">#0F4D33</color>
+    <color name="primary_container">#B6F2CB</color>
+    <color name="on_primary_container">#00210F</color>
+    <color name="secondary">#4D6357</color>
 </resources>

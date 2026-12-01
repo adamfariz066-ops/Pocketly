@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Poketly</string>
+    <string name="app_name">Pocketly</string>
     <string name="title_calculate">Calculate Today\'s Budget</string>
     <string name="hint_balance">Current balance</string>
     <string name="hint_fixed">Fixed costs until next income</string>
