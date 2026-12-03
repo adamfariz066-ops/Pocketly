@@ -25,9 +25,14 @@ Students often run out of money before their PTPTN funds or scholarships arrive,
 5. Unit tests: right-click `BudgetCalculatorTest` and choose Run.
 
 ## Screenshots
-| Phone (OPPO CPH2639)                 | Tablet (Pixel Tablet emulator, API 36) |
-|--------------------------------------|----------------------------------------|
-| ![](screenshots/phone_calculate.jpg) | ![](screenshots/tablet_calculate.png)  |
+
+**Phone (OPPO CPH2639)**
+
+![Phone screenshot](screenshots/phone_calculate.jpg)
+
+**Tablet (Pixel Tablet emulator, API 36)**
+
+![Tablet screenshot](screenshots/tablet_calculate.png)
 
 ## Testing
 8 unit tests (4 normal, 2 boundary, 2 invalid) in `BudgetCalculatorTest`, all passing.
